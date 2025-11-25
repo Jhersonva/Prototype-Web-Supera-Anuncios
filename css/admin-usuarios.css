@@ -1,0 +1,102 @@
+body {
+    background: #f7f7f7;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Contenedor */
+.usuarios-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Tarjeta */
+.usuario-card {
+    background: white;
+    border-radius: 14px;
+    padding: 14px;
+    display: flex;
+    gap: 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.usuario-img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.usuario-info {
+    flex-grow: 1;
+}
+
+.usuario-nombre {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.usuario-item {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Tipo (Empresa / Personal) */
+.usuario-tipo {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+}
+
+.tipo-empresa {
+    background: #0d6efd;
+}
+
+.tipo-personal {
+    background: #dc3545;
+}
+
+/* Menú inferior */
+.bottom-nav {
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    border-top: 1px solid #e5e5e5;
+}
+
+.bottom-nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 12px;
+}
+
+.bottom-nav i {
+    font-size: 18px;
+}
+
+.nav-item-active {
+    color: #007bff;
+}
+
+.nav-item-active {
+  color: red !important;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+
+    .usuario-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .usuario-img {
+        width: 80px;
+        height: 80px;
+    }
+}

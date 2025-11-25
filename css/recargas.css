@@ -1,0 +1,42 @@
+body {
+  background: #f7f7f7;
+}
+
+/* Tarjetas de promoción */
+.promo-card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid #e5e5e5;
+  transition: 0.2s;
+  cursor: pointer;
+}
+.promo-card:hover {
+  transform: scale(1.04);
+  border-color: #ff3b3b;
+}
+.promo-card.selected {
+  border-color: #ff3b3b;
+  box-shadow: 0 0 8px rgba(255, 0, 0, 0.3);
+}
+
+/* Método de pago */
+.pago-opcion {
+  background: white;
+  padding: 12px;
+  text-align: center;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.pago-opcion img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+.pago-opcion.selected {
+  border-color: #ff3b3b;
+  box-shadow: 0 0 8px rgba(255, 0, 0, 0.3);
+  transform: scale(1.04);
+}

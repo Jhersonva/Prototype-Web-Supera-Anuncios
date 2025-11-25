@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perfil (redirigiendo)</title>
+  <script>
+    // Redirección inmediata según sesión
+    (function() {
+      try {
+        const usuario = JSON.parse(localStorage.getItem('usuario'));
+        if (usuario && usuario.email) {
+          // si está logueado -> perfil anunciante
+          window.location.replace('perfil-anunciante.html');
+        } else {
+          // si no está logueado -> perfil invitado
+          window.location.replace('perfil-invitado.html');
+        }
+      } catch(e) {
+        // en caso de error, ir a invitado por defecto
+        window.location.replace('perfil-invitado.html');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Si por alguna razón JS está desactivado el usuario verá esto -->
+  <p>Redirigiendo al perfil… Si no se redirige, <a href="perfil-invitado.html">ver perfil invitado</a>.</p>
+</body>
+</html>

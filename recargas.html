@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recargas</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="css/recargas.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV SUPERIOR -->
+<nav class="navbar bg-white px-3 shadow-sm fixed-top d-flex justify-content-between">
+  <div class="d-flex align-items-center gap-2">
+    <img src="assets/icons/logo.jpg" width="26">
+    <strong>VIVA ANUNCIOS!</strong>
+  </div>
+
+  <div class="d-flex align-items-center gap-3">
+    <div id="userNav" class="d-flex align-items-center gap-2"></div>
+  </div>
+</nav>
+
+<div class="container mt-5 pt-4 mb-5">
+
+  <h4 class="fw-bold mt-4">Recargar Saldo</h4>
+  <p class="text-muted">Selecciona un tipo de recarga para continuar.</p>
+
+  <!-- SELECTOR -->
+  <div class="d-flex gap-2 mt-3">
+    <button id="btnShowPromos" class="btn btn-danger w-50">Promociones</button>
+    <button id="btnShowLibre" class="btn btn-outline-danger w-50">Recarga libre</button>
+  </div>
+
+  <!-- SECCIÓN PROMOCIONES -->
+  <div id="seccionPromos" class="mt-4" style="display:none;">
+    <h5 class="fw-semibold">Promociones</h5>
+    <div id="promoContainer" class="row g-3 mt-2"></div>
+  </div>
+
+  <!-- SECCIÓN RECARGA LIBRE -->
+  <div id="seccionLibre" class="mt-4" style="display:none;">
+    <h5 class="fw-semibold">Ingresa un monto</h5>
+    <input type="number" id="montoLibre" class="form-control mt-2" placeholder="Ingresa un monto (mínimo S/. 1)">
+  </div>
+
+  <hr class="my-4">
+
+  <div id="infoPago" class="mt-4" style="display:none;"></div>
+  <!-- MÉTODOS DE PAGO -->
+  <h5 class="fw-semibold">Método de pago</h5>
+  <div class="row g-3 mt-2">
+    <div class="col-6 col-md-3">
+      <div class="pago-opcion" data-metodo="yape">
+        <img src="assets/pagos/yape.png">
+        <p class="mt-2">Yape</p>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="pago-opcion" data-metodo="plin">
+        <img src="assets/pagos/plin.webp">
+        <p class="mt-2">Plin</p>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="pago-opcion" data-metodo="bcp">
+        <img src="assets/pagos/bcp.jpg">
+        <p class="mt-2">BCP</p>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="pago-opcion" data-metodo="interbank">
+        <img src="assets/pagos/interbank.png">
+        <p class="mt-2">Interbank</p>
+      </div>
+    </div>
+  </div>
+
+  <button id="btnRecargar" class="btn btn-danger w-100 mt-4 py-2 fw-bold">
+    Enviar solicitud de recarga
+  </button>
+
+</div>
+
+<!-- MENÚ INFERIOR -->
+<div class="bottom-nav bg-white shadow-lg p-2 d-flex justify-content-around position-fixed w-100">
+
+  <a id="navInicio" href="index.html" class="text-center">
+    <i class="fas fa-house"></i><br>Inicio
+  </a>
+
+  <a id="navMisAnuncios" href="mis-anuncios.html" class="text-center">
+    <i class="fa-solid fa-table-cells-large"></i><br>Mis Anuncios
+  </a>
+
+  <a id="navMensajes" href="admin/admin-mensajes.html" class="text-center">
+    <i class="fa-regular fa-message"></i><br>Mensajes
+  </a>
+
+  <a id="navRecargar" href="anuncios.html" class="text-center nav-item-active">
+    <i class="fa-solid fa-dollar-sign"></i><br>Recargar
+  </a>
+
+  <a id="navPerfil" href="perfil.html" class="text-center">
+    <i class="fa-solid fa-user"></i><br>Perfil
+  </a>
+
+</div>
+
+<script src="js/recargas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

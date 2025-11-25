@@ -1,0 +1,22 @@
+.detalle-img {
+  height: 450px;        
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+#otrosMetodos a {
+  padding: 6px 14px;        /* Más espacio interno */
+  font-size: 0.75rem;
+  text-align: center;
+  border-radius: 10px;      /* Bordes más bonitos */
+}
+
+#otrosMetodos i {
+  font-size: 1.1rem;        /* Íconos un poco más grandes */
+  margin-bottom: 3px;
+}
+
+#otrosMetodos {
+  gap: 50px;                /* Este es el espacio entre cada icono */
+}
+

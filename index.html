@@ -1,0 +1,166 @@
+<!--index.html-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Supera Anuncios - Inicio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAV SUPERIOR -->
+<nav class="navbar bg-white px-3 shadow-sm fixed-top d-flex justify-content-between">
+
+  <!-- IZQUIERDA -->
+  <div class="d-flex align-items-center gap-2">
+    <img src="assets/icons/logo.jpg" width="26">
+    <strong>Supera Anuncios!</strong>
+  </div>
+
+  <!-- DERECHA -->
+  <div class="d-flex align-items-center gap-3">
+
+    <!-- Aquí se insertará el usuario -->
+    <div id="userNav" class="d-flex align-items-center gap-2"></div>
+  </div>
+</nav>
+
+<!-- CARRUSEL A PANTALLA COMPLETA -->
+<div id="heroCarousel" class="carousel slide mt-5 pt-3" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active position-relative">
+      <img src="https://universidadeuropea.com/resources/media/images/diferencias-publicidad-marketing-1200x630.original.jpg"
+           class="d-block w-100 hero-img" alt="">
+      <div class="carousel-caption-custom">
+        <h6 class="fw-bold">ENCUENTRA TODO LO QUE BUSCAS Y PUBLICA TUS ANUNCIOS</h6>
+        <p>Lorem Ipsum es simplemente texto de relleno.</p>
+      </div>
+    </div>
+
+    <div class="carousel-item position-relative">
+      <img src="https://mailrelay.com/wp-content/uploads/2017/02/estrategia-de-email-marketing.png"
+           class="d-block w-100 hero-img" alt="">
+      <div class="carousel-caption-custom">
+        <h6 class="fw-bold">Lo que buscas, Aquí lo encuentras</h6>
+        <p>Publica, vende y encuentra lo que buscas fácilmente.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<!-- AHORA SÍ EL CONTENEDOR -->
+<div class="container mt-3">
+
+<div class="mt-5 pt-3 container">
+
+
+  <!-- BUSCADOR -->
+  <div class="input-group mb-3">
+    <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass"></i></span>
+    <input type="text" class="form-control" id="buscarInput" placeholder="Buscar anuncios...">
+  </div>
+
+  <!-- CATEGORIAS 
+  <select id="categoriaFiltro" class="form-select mb-4"></select>-->
+
+  <!-- BOTÓN DE VOLVER -->
+  <button id="btnVolver" class="btn btn-outline-secondary mb-3 d-none"
+          onclick="volverNavegacion()">
+      ← Volver
+  </button>
+
+  <!-- CARDS DE ANUNCIOS -->
+  <div id="listaAnuncios" class="row g-3"></div>
+
+</div>
+
+<!-- BOTÓN FLOTANTE -->
+<button class="btn btn-danger shadow btn-float d-flex align-items-center gap-2 px-3 py-2 rounded-pill"
+        onclick="location.href='crear-anuncio.html'">
+  <i class="fa-solid fa-plus"></i>
+  <span>Crear Anuncio</span>
+</button>
+
+<!-- MODAL COMPARTIR -->
+<div class="modal fade" id="modalCompartir" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Compartir anuncio</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+
+        <input id="linkCompartir" class="form-control mb-3" readonly>
+
+        <button class="btn btn-outline-dark w-100 mb-2" onclick="copiarLink()">
+          <i class="fa-solid fa-copy me-1"></i> Copiar enlace
+        </button>
+
+        <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+
+          <a id="shareWhatsapp" class="share-icon text-success fs-3"><i class="fa-brands fa-whatsapp"></i></a>
+          <a id="shareMessenger" class="share-icon text-primary fs-3"><i class="fa-brands fa-facebook-messenger"></i></a>
+          <a id="shareFacebook" class="share-icon text-primary fs-3"><i class="fa-brands fa-facebook"></i></a>
+          <a id="shareTikTok" class="share-icon text-dark fs-3"><i class="fa-brands fa-tiktok"></i></a>
+          <a id="shareTelegram" class="share-icon text-info fs-3"><i class="fa-brands fa-telegram"></i></a>
+          <a id="shareInstagram" class="share-icon text-danger fs-3"><i class="fa-brands fa-instagram"></i></a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MENÚ INFERIOR -->
+<div class="bottom-nav bg-white shadow-lg p-2 d-flex justify-content-around position-fixed w-100">
+
+  <a id="navInicio" href="index.html" class="text-center nav-item-active">
+    <i class="fas fa-house"></i><br>Inicio
+  </a>
+
+  <a id="navMisAnuncios" href="mis-anuncios.html" class="text-center">
+    <i class="fa-solid fa-table-cells-large"></i><br>Mis Anuncios
+  </a>
+
+  <a id="navMensajes" href="admin/admin-mensajes.html" class="text-center">
+    <i class="fa-regular fa-message"></i><br>Mensajes
+  </a>
+
+  <a id="navRecargar" href="recargas.html" class="text-center">
+      <i class="fa-solid fa-dollar-sign"></i><br>Recargar
+  </a>
+
+  <a id="navPerfil" href="perfil.html" class="text-center">
+    <i class="fa-solid fa-user"></i><br>Perfil
+  </a>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/anuncios.js"></script>
+<script src="js/app.js"></script>
+<script src="js/admin-menu.js"></script>
+
+</body>
+</html>

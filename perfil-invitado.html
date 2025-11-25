@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfil — Invitado</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <style>
+        .perfil-container {
+            margin-top: 100px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .perfil-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #eee;
+            margin-bottom: 15px;
+        }
+
+        .perfil-nombre {
+            font-size: 1.4rem;
+            font-weight: 600;
+        }
+
+        .perfil-desc {
+            font-size: 0.95rem;
+            color: #666;
+            margin: 10px auto 20px;
+            max-width: 350px;
+        }
+
+        .btn-login {
+            font-size: 1rem;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV SUPERIOR -->
+    <nav class="navbar bg-white px-3 shadow-sm fixed-top d-flex justify-content-between">
+
+        <!-- IZQUIERDA -->
+        <div class="d-flex align-items-center gap-2">
+            <img src="../assets/icons/logo.jpg" width="26">
+            <strong>VIVA ANUNCIOS!</strong>
+        </div>
+
+        <!-- DERECHA -->
+        <div class="d-flex align-items-center gap-3">
+
+            <!-- Aquí se insertará el usuario -->
+            <div id="userNav" class="d-flex align-items-center gap-2"></div>
+        </div>
+    </nav>
+
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="perfil-container">
+
+        <img src="assets/icons/profile.png" class="perfil-img">
+
+        <div class="perfil-nombre">Invitado</div>
+
+        <p class="perfil-desc">
+            Estás navegando como invitado.  
+            Para contactar con un anunciante o publicar tus propios anuncios, inicia sesión.
+        </p>
+
+        <button class="btn btn-primary btn-login" onclick="location.href='login.html'">
+            <i class="fa-solid fa-right-to-bracket me-2"></i> Ingresar
+        </button>
+    </div>
+
+
+
+    <!-- MENÚ INFERIOR -->
+    <div class="bottom-nav bg-white shadow-lg p-2 d-flex justify-content-around position-fixed w-100">
+
+        <a id="navInicio" href="index.html" class="text-center">
+            <i class="fas fa-house"></i><br>Inicio
+        </a>
+
+        <a id="navMisAnuncios" href="mis-anuncios.html" class="text-center">
+            <i class="fa-solid fa-table-cells-large"></i><br>Mis Anuncios
+        </a>
+
+        <a id="navMensajes" href="admin/admin-mensajes.html" class="text-center">
+            <i class="fa-regular fa-message"></i><br>Mensajes
+        </a>
+
+        <a id="navRecargar" href="recargas.html" class="text-center">
+            <i class="fa-solid fa-dollar-sign"></i><br>Recargar
+        </a>
+
+        <a id="navPerfil" href="perfil.html" class="text-center nav-item-active">
+            <i class="fa-solid fa-user"></i><br>Perfil
+        </a>
+
+    </div>
+
+
+
+    <!-- JS -->
+    <script src="../js/app.js"></script>
+</body>
+
+</html>
